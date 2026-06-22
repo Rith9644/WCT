@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dictionary Café</title>
+    <link rel="icon" type="image/png" href="images/Logo.png">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="Style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="Style2/home.css">
+</head>
+<body>
+    <!-- Navbar -->
+<nav class="navbar navbar-expand-lg fixed-top custom-navbar">
+  <div class="container-fluid">
+      <a class="navbar-brand me-auto d-flex align-items-center" href="#">
+        <img src="images/Logo.png" alt="Logo" height="50" class="me-2">
+      <span>Dictionary Café</span>
+      </a>
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+      <div class="offcanvas-header">
+        <a class="navbar-brand me-auto d-flex align-items-center" href="#">
+          <img src="images/Logo.png" alt="Logo" height="50" class="me-2">
+          <span class="text-black">Dictionary Café</span>
+        </a>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav justify-content-center flex-grow-1 pe-3">
+          <li class="nav-item">
+            <a class="nav-link mx-lg-2 active" aria-current="page" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link mx-lg-2" href="about.html">About</a>
+          </li>
+            <li class="nav-item">
+            <a class="nav-link mx-lg-2" href="menu.html">Menu</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link mx-lg-2" href="contact.html">Contact</a>
+          </li>
+        </ul> 
+      </div>
+    </div>
+    <a href="#" class="login-button">Login</a>
+     <button class="navbar-toggler pe-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+  </div>
+</nav>
+    <!-- End Navbar -->
+
+    <!-- Hero Section -->
+     <section class="hero-section">
+        <div class="container h-100">
+            <div class="row h-100 align-items-center">
+                <div class="col-lg-7 text-white">
+                    <p class="hero-tag">Freshly brewed every day</p>
+                    <h1 class="display-4 fw-bold mb-3">
+                        Welcome to <span>Dictionary Café</span>
+                    </h1>
+                    <p class="hero-text mb-4">
+                        Sip your favorite coffee, enjoy a cozy atmosphere, and discover a place where great taste meets conversation.
+                    </p>
+                    <div class="d-flex gap-3">
+                        <a href="menu.html" class="btn hero-btn explore-menu-btn">Explore Menu</a>
+                        <a href="contact.html" class="btn hero-btn visit-us-btn">Visit Us</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-5 mt-5 mt-lg-0">
+                    <div class="hero-card">
+                        <p class="mb-1 text-muted small">Today's Special</p>
+                        <h4 class="fw-bold">Cinnamon Latte</h4>
+                        <p class="mb-3">A warm blend of espresso, milk, and sweet cinnamon spice.</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="fw-semibold">Open Daily</span>
+                            <span class="text-muted">7:00 AM - 9:00 PM</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+     </section>
+
+    <!-- End Hero Section -->
+
+    <!-- Highlights Section -->
+    <section class="highlights-section py-5">
+        <div class="container">
+            <div class="row g-4 text-center">
+                <div class="col-md-4">
+                    <div class="feature-card" tabindex="0">
+                        <i class="bi bi-cup-hot"></i>
+                        <h5>Premium Coffee</h5>
+                        <p>Freshly roasted beans brewed to perfection.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card" tabindex="0">
+                        <i class="bi bi-emoji-smile"></i>
+                        <h5>Relaxing Atmosphere</h5>
+                        <p>Comfortable seating and a cozy space for everyone.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card" tabindex="0">
+                        <i class="bi bi-clock-history"></i>
+                        <h5>Fast Service</h5>
+                        <p>Quick, friendly service for your busy day.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- End Highlights Section -->
+
+    <!-- Footer -->
+ <footer class="bg-dark text-white pt-3 pb-4">
+    <div class="container">
+        <div class="row gy-4">
+
+            <!-- Brand -->
+            <div class="col-lg-4 col-md-6 text-center text-lg-start">
+                <h3 class="fw-bold mb-3 fs-4">☕ Dictionary Coffee</h3>
+                <p class="text-light mb-4 fs-6">
+                    Every cup has a story. Enjoy premium coffee, cozy spaces,
+                    and unforgettable moments.
+                </p>
+
+                <div class="d-flex justify-content-center justify-content-lg-start gap-3">
+                    <a href="#" class="social-icon">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <i class="bi bi-twitter-x"></i>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <i class="bi bi-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-lg-4 col-md-6 text-center">
+                <h5 class="fw-bold mb-3 fs-5">Quick Links</h5>
+
+                <ul class="list-unstyled fs-6">
+                    <li class="mb-2">
+                        <a href="index.html" class="footer-link text-white">Home</a>
+                    </li>
+                    <li class="mb-2">
+                        <a href="about.html" class="footer-link text-white">About</a>
+                    </li>
+                    <li class="mb-2">
+                        <a href="menu.html" class="footer-link text-white">Menu</a>
+                    </li>
+                    <li>
+                        <a href="contact.html" class="footer-link text-white">Contact</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div class="col-lg-4 text-center text-lg-end">
+                <h5 class="fw-bold mb-3 fs-5">Contact Us</h5>
+
+                <p class="mb-2 fs-6">
+                    <i class="bi bi-envelope-fill me-2"></i>
+                    info@dictionarycoffee.com
+                </p>
+
+                <p class="mb-2 fs-6">
+                    <i class="bi bi-telephone-fill me-2"></i>
+                    +855 96 445 154 9
+                </p>
+
+                <p class="fs-6">
+                    <i class="bi bi-geo-alt-fill me-2"></i>
+                    Phnom Penh, Cambodia
+                </p>
+            </div>
+
+        </div>
+
+        <hr class="border-secondary my-4">
+
+        <div class="row align-items-center gy-2">
+            <div class="col-md-6 text-center text-md-start">
+                <p class="mb-0 fs-6">
+                    © 2026 Dictionary Coffee. All Rights Reserved.
+                </p>
+            </div>
+
+            <div class="col-md-6 text-center text-md-end">
+                <a href="#" class="footer-link-small text-white fs-6">
+                    Privacy Policy
+                </a>
+                <span class="mx-2">|</span>
+                <a href="#" class="footer-link-small text-white fs-6">
+                    Terms of Service
+                </a>
+            </div>
+        </div>
+    </div>
+</footer>
+     
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

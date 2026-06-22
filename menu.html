@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Dictionary Café</title>
+    <link rel="icon" type="image/png" href="images/Logo.png">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="Style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="Style2/menu.css">
+</head>
+<body>
+    <!-- Navbar -->
+<nav class="navbar navbar-expand-lg fixed-top custom-navbar">
+  <div class="container-fluid">
+      <a class="navbar-brand me-auto d-flex align-items-center" href="#">
+        <img src="images/Logo.png" alt="Logo" height="50" class="me-2">
+      <span>Dictionary Café</span>
+      </a>
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+      <div class="offcanvas-header">
+        <a class="navbar-brand me-auto d-flex align-items-center" href="#">
+          <img src="images/Logo.png" alt="Logo" height="50" class="me-2">
+          <span class="text-black">Dictionary Café</span>
+        </a>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav justify-content-center flex-grow-1 pe-3">
+          <li class="nav-item">
+            <a class="nav-link mx-lg-2 " aria-current="page" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link mx-lg-2" href="about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link mx-lg-2 active" href="menu.html">Menu</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link mx-lg-2" href="contact.html">Contact</a>
+          </li>
+           
+        </ul> 
+      </div>
+    </div>
+    <a href="#" class="login-button">Login</a>
+     <button class="navbar-toggler pe-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+  </div>
+</nav>
+    <!-- End Navbar -->
+
+    <!-- Menu Hero Section -->
+    <section class="menu-hero">
+        <div class="container h-100 d-flex align-items-center">
+            <div class="row w-100 align-items-center">
+                <div class="col-lg-7 text-white">
+                    <p class="menu-tag">Our Signature Collection</p>
+                    <h1 class="display-5 fw-bold mb-3">Discover Our Menu</h1>
+                    <p class="menu-text">From rich espresso drinks to sweet pastries, enjoy a perfect blend of flavor and comfort.</p>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+    <!-- End Menu Hero Section -->
+
+    <!-- Menu Section -->
+    <section class="menu-section py-5">
+        <div class="container">
+            <div class="menu-filter text-center mb-4">
+                <button class="filter-btn active">All</button>
+                <button class="filter-btn">Coffee</button>
+                <button class="filter-btn">Tea</button>
+                <button class="filter-btn">Bakery</button>
+            </div>
+
+            <div class="row g-4" id="menuItems">
+                <div class="col-md-6 col-lg-4 menu-item" data-category="coffee">
+                    <div class="menu-card">
+                        <img src="images/Es.jpeg" alt="Cappuccino" class="menu-image">
+
+                        <span class="menu-price">$1.50</span>
+                        <h5>Cappuccino</h5>
+                        <p>Espresso with steamed milk and a silky foam top.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 menu-item" data-category="coffee">
+                    <div class="menu-card">
+                        <img src="images/Caramel Latte.jpg" alt="Caramel Latte" class="menu-image">
+
+                        <span class="menu-price">$2.50</span>
+                        <h5>Caramel Latte</h5>
+                        <p>Sweet caramel notes blended with smooth espresso.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 menu-item" data-category="tea">
+                    <div class="menu-card">
+                        <img src="images/Iced-Matcha-Latte-recipe.jpg" alt="Matcha Latte" class="menu-image">
+
+                        <span class="menu-price">$2.00</span>
+                        <h5>Matcha Latte</h5>
+                        <p>Sweet matcha green tea blended with steamed milk.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 menu-item" data-category="bakery">
+                    <div class="menu-card">
+                        <img src="images/sp_web__0004_ham_and_cheese_croissant_cmyk_small.jpg" alt="Cheese Croissant" class="menu-image">
+
+                        <span class="menu-price">$2.00</span>
+                        <h5>Cheese Croissant</h5>
+                        <p>Golden flaky croissant filled with cheese.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 menu-item" data-category="coffee">
+                    <div class="menu-card">
+                        <img src="images/Iced_Americano.jpg" alt="Iced Americano" class="menu-image">
+
+                        <span class="menu-price">$1.50</span>
+                        <h5>Iced Americano</h5>
+                        <p>Strong espresso served over ice with a refreshing finish.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 menu-item" data-category="bakery">
+                    <div class="menu-card">
+                        <img src="images/featured-image-chocolate-espresso-muffins.jpg" alt="Chocolate Muffin" class="menu-image">
+
+                        <span class="menu-price">$1.70</span>
+                        <h5>Chocolate Muffin</h5>
+                        <p>Soft chocolate muffin with a rich and fluffy texture.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- End Menu Section -->
+
+    <!-- Footer -->
+ <footer class="bg-dark text-white pt-3 pb-4">
+    <div class="container">
+        <div class="row gy-4">
+
+            <!-- Brand -->
+            <div class="col-lg-4 col-md-6 text-center text-lg-start">
+                <h3 class="fw-bold mb-3 fs-4">☕ Dictionary Coffee</h3>
+                <p class="text-light mb-4 fs-6">
+                    Every cup has a story. Enjoy premium coffee, cozy spaces,
+                    and unforgettable moments.
+                </p>
+
+                <div class="d-flex justify-content-center justify-content-lg-start gap-3">
+                    <a href="#" class="social-icon">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <i class="bi bi-twitter-x"></i>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <i class="bi bi-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-lg-4 col-md-6 text-center">
+                <h5 class="fw-bold mb-3 fs-5">Quick Links</h5>
+
+                <ul class="list-unstyled fs-6">
+                    <li class="mb-2">
+                        <a href="index.html" class="footer-link text-white">Home</a>
+                    </li>
+                    <li class="mb-2">
+                        <a href="about.html" class="footer-link text-white">About</a>
+                    </li>
+                    <li class="mb-2">
+                        <a href="menu.html" class="footer-link text-white">Menu</a>
+                    </li>
+                    <li>
+                        <a href="contact.html" class="footer-link text-white">Contact</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div class="col-lg-4 text-center text-lg-end">
+                <h5 class="fw-bold mb-3 fs-5">Contact Us</h5>
+
+                <p class="mb-2 fs-6">
+                    <i class="bi bi-envelope-fill me-2"></i>
+                    info@dictionarycoffee.com
+                </p>
+
+                <p class="mb-2 fs-6">
+                    <i class="bi bi-telephone-fill me-2"></i>
+                    +855 96 445 154 9
+                </p>
+
+                <p class="fs-6">
+                    <i class="bi bi-geo-alt-fill me-2"></i>
+                    Phnom Penh, Cambodia
+                </p>
+            </div>
+
+        </div>
+
+        <hr class="border-secondary my-4">
+
+        <div class="row align-items-center gy-2">
+            <div class="col-md-6 text-center text-md-start">
+                <p class="mb-0 fs-6">
+                    © 2026 Dictionary Coffee. All Rights Reserved.
+                </p>
+            </div>
+
+            <div class="col-md-6 text-center text-md-end">
+                <a href="#" class="footer-link-small text-white fs-6">
+                    Privacy Policy
+                </a>
+                <span class="mx-2">|</span>
+                <a href="#" class="footer-link-small text-white fs-6">
+                    Terms of Service
+                </a>
+            </div>
+        </div>
+    </div>
+</footer>
+     
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script>
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const menuItems = document.querySelectorAll('.menu-item');
+
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const selected = button.textContent.trim().toLowerCase();
+
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                button.classList.add('active');
+
+                menuItems.forEach(item => {
+                    const category = item.getAttribute('data-category');
+                    const shouldShow = selected === 'all' || category === selected;
+                    item.style.display = shouldShow ? '' : 'none';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
